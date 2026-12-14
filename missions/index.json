@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T15:05:23.365Z",
- "next_check": "2026-12-14T18:05:23.365Z",
+ "generated_at": "2026-12-14T18:05:13.088Z",
+ "next_check": "2026-12-14T21:05:13.088Z",
  "missions": [],
  "not_shown": {
-  "count": 6,
+  "count": 2,
   "reasons": [
    {
     "reason": "single_report, 1 independent outlet(s)",
-    "n": 6
+    "n": 2
    }
   ]
  }
