@@ -1,7 +1,21 @@
 {
- "generated_at": "2026-12-14T18:05:13.088Z",
- "next_check": "2026-12-14T21:05:13.088Z",
- "missions": [],
+ "generated_at": "2026-12-14T21:05:20.169Z",
+ "next_check": "2026-12-15T00:05:20.169Z",
+ "missions": [
+  {
+   "id": "auto-yemen-2026-12-14-taiz-ed993a",
+   "file": "auto-yemen-2026-12-14-taiz-ed993a.json",
+   "war": "yemen",
+   "name": "Reported strike on Taiz, 14 Dec 2026",
+   "start": "2026-12-14T00:00:00Z",
+   "end": "2026-12-14T23:59:59Z",
+   "certainty": "reported",
+   "version": 1,
+   "early": true,
+   "withdrawn": null,
+   "label": "Assembled by a program from 3 reports (2 independent outlets); not reviewed by a person."
+  }
+ ],
  "not_shown": {
   "count": 2,
   "reasons": [

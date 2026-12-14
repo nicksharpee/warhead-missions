@@ -1,0 +1,130 @@
+{
+ "id": "auto-yemen-2026-12-14-taiz-ed993a",
+ "format": 2,
+ "name": "Reported strike on Taiz, 14 Dec 2026",
+ "war": "yemen",
+ "start": "2026-12-14T00:00:00Z",
+ "end": "2026-12-14T23:59:59Z",
+ "open_at": "2026-12-14T00:00:00Z",
+ "view": {
+  "center": [
+   44.0209,
+   13.5795
+  ],
+  "zoom": 7,
+  "pitch": 50,
+  "bearing": 0
+ },
+ "display_height_m": 1000,
+ "display_height_note": "Height not published: pieces are drawn 1,000 m above the ground.",
+ "said_by": "According to Saudi-led coalition and Yemeni government, as reported by the outlets listed.",
+ "sources": [
+  {
+   "id": "s1",
+   "outlet": "Al Jazeera",
+   "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+   "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front",
+   "date": "2026-12-14T20:17:31.000Z"
+  },
+  {
+   "id": "s2",
+   "outlet": "Arab News",
+   "title": "Yemeni forces claim 1,358 strikes on Houthis, say they repelled Taiz assaults",
+   "url": "https://www.arabnews.com/middle-east/yemeni-forces-claim-1358-strikes-on-houthis-say-they-repelled-taiz-assaults-3016461",
+   "date": "2026-12-14T17:50:37.287Z"
+  },
+  {
+   "id": "s3",
+   "outlet": "Al Jazeera",
+   "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+   "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front",
+   "date": "2026-12-14T20:17:31.000Z"
+  }
+ ],
+ "places": {},
+ "targets": {
+  "taiz": {
+   "name": "Taiz",
+   "lon": 44.0209,
+   "lat": 13.5795,
+   "side": null,
+   "what": "Houthi sites on the Sabr front in the Taiz governorate on Monday"
+  }
+ },
+ "specs": {},
+ "pieces": [
+  {
+   "id": "p3",
+   "kind": "weapon",
+   "spec": null,
+   "side": "coalition",
+   "named_as": "air strikes",
+   "count": 54,
+   "level": "class",
+   "level_note": "Named in the reports; no reference entry, so no model is drawn.",
+   "facts": [
+    [
+     "Count",
+     "reported 54 air strikes targeting Houthi sites",
+     "s1"
+    ],
+    [
+     "Target",
+     "Houthi sites on the Sabr front in the Taiz governorate on Monday",
+     "s1"
+    ],
+    [
+     "Time",
+     "the Sabr front in the Taiz governorate on Monday",
+     "s1"
+    ]
+   ],
+   "drawn": 1,
+   "place": "taiz",
+   "t0": "2026-12-14T00:00:00Z",
+   "t1": "2026-12-14T23:59:59Z",
+   "times_note": "Only the date was published, so it is shown across that whole day (UTC).",
+   "end": {
+    "type": "no_track",
+    "text": "No further published track."
+   }
+  }
+ ],
+ "notes": [
+  {
+   "side": "houthis",
+   "label": "mortar shells",
+   "text": "civilians were reported killed as a hospital was hit in Taiz / mortar shells struck the facility during the night No published time, so it is not placed on the timeline.",
+   "src": "s1"
+  },
+  {
+   "side": "houthis",
+   "label": "mortars",
+   "text": "the militia shelled Al-Thawra General Hospital in Taiz overnight No published time, so it is not placed on the timeline.",
+   "src": "s2"
+  }
+ ],
+ "auto": {
+  "assembled_at": "2026-12-14T21:05:18.079Z",
+  "certainty": "reported",
+  "independent_outlets": 2,
+  "accounts_of": [
+   "coalition"
+  ],
+  "label": "Assembled by a program from 3 reports (2 independent outlets); not reviewed by a person.",
+  "checked_by_person": false,
+  "checked_at": "2026-12-14T21:05:20.169Z",
+  "next_check": "2026-12-15T00:05:20.169Z",
+  "version": 1,
+  "first_at": "2026-12-14T21:05:20.169Z",
+  "history": [
+   {
+    "version": 1,
+    "at": "2026-12-14T21:05:20.169Z",
+    "note": "First version."
+   }
+  ],
+  "early": true
+ },
+ "war_name": "Yemen war (Houthis vs Saudi-led coalition)"
+}
