@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-14T21:05:20.169Z",
- "next_check": "2026-12-15T00:05:20.169Z",
+ "generated_at": "2026-12-15T00:05:26.497Z",
+ "next_check": "2026-12-15T03:05:26.497Z",
  "missions": [
+  {
+   "id": "auto-sudan-2026-12-14-khartoum-35ac9d",
+   "file": "auto-sudan-2026-12-14-khartoum-35ac9d.json",
+   "war": "sudan",
+   "name": "Reported strike on Khartoum, 14 Dec 2026",
+   "start": "2026-12-14T00:00:00Z",
+   "end": "2026-12-14T23:59:59Z",
+   "certainty": "reported",
+   "version": 1,
+   "early": true,
+   "withdrawn": null,
+   "label": "Assembled by a program from 2 reports (2 independent outlets); not reviewed by a person."
+  },
   {
    "id": "auto-yemen-2026-12-14-taiz-ed993a",
    "file": "auto-yemen-2026-12-14-taiz-ed993a.json",
@@ -17,11 +30,11 @@
   }
  ],
  "not_shown": {
-  "count": 2,
+  "count": 3,
   "reasons": [
    {
     "reason": "single_report, 1 independent outlet(s)",
-    "n": 2
+    "n": 3
    }
   ]
  }

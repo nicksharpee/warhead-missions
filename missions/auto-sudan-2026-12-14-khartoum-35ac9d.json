@@ -1,0 +1,155 @@
+{
+ "id": "auto-sudan-2026-12-14-khartoum-35ac9d",
+ "format": 2,
+ "name": "Reported strike on Khartoum, 14 Dec 2026",
+ "war": "sudan",
+ "start": "2026-12-14T00:00:00Z",
+ "end": "2026-12-14T23:59:59Z",
+ "open_at": "2026-12-14T00:00:00Z",
+ "view": {
+  "center": [
+   32.532,
+   15.552
+  ],
+  "zoom": 7,
+  "pitch": 50,
+  "bearing": 0
+ },
+ "display_height_m": 1000,
+ "display_height_note": "Height not published: pieces are drawn 1,000 m above the ground.",
+ "said_by": "According to Sudanese Armed Forces, as reported by the outlets listed.",
+ "sources": [
+  {
+   "id": "s1",
+   "outlet": "The National",
+   "title": "Sudan's military says RSF drones attacked Khartoum, causing casualties and damage",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/14/sudans-military-says-rsf-drones-attacked-khartoum-causing-casualties-and-damage/",
+   "date": "2026-12-14T12:20:40.836Z"
+  },
+  {
+   "id": "s2",
+   "outlet": "Al Jazeera",
+   "title": "Drone attack on Sudan’s capital Khartoum kills one",
+   "url": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one",
+   "date": "2026-12-14T14:02:18.000Z"
+  }
+ ],
+ "places": {},
+ "targets": {
+  "khartoum": {
+   "name": "Khartoum",
+   "lon": 32.532,
+   "lat": 15.552,
+   "side": null,
+   "what": "RSF drones struck Khartoum at dawn, causing casualties and material damage",
+   "after": "the suburb of Arkaweet was hit by attacks involving one-way drones",
+   "after_src": [
+    "s2"
+   ]
+  }
+ },
+ "specs": {},
+ "pieces": [
+  {
+   "id": "p1",
+   "kind": "drone",
+   "spec": null,
+   "side": "rsf",
+   "named_as": "drones",
+   "count_text": "a number of drones",
+   "level": "class",
+   "level_note": "Type not given.",
+   "facts": [
+    [
+     "Count",
+     "confronted at dawn today a number of drones that targeted Khartoum",
+     "s1"
+    ],
+    [
+     "Target",
+     "RSF drones struck Khartoum at dawn, causing casualties and material damage",
+     "s1"
+    ],
+    [
+     "Time",
+     "Our anti-aircraft systems confronted at dawn today a number of drones that targeted Khartoum",
+     "s1"
+    ],
+    [
+     "Outcome",
+     "RSF drones struck Khartoum at dawn, causing casualties and material damage",
+     "s1"
+    ]
+   ],
+   "place": "khartoum",
+   "t0": "2026-12-14T00:00:00Z",
+   "t1": "2026-12-14T23:59:59Z",
+   "times_note": "Only the date was published, so it is shown across that whole day (UTC).",
+   "end": {
+    "type": "hit",
+    "text": "RSF drones struck Khartoum at dawn, causing casualties and material damage",
+    "src": "s1"
+   }
+  },
+  {
+   "id": "p2",
+   "kind": "drone",
+   "spec": null,
+   "side": "rsf",
+   "named_as": "one-way drones",
+   "count_text": "number not published",
+   "level": "class",
+   "level_note": "Type not given.",
+   "facts": [
+    [
+     "Target",
+     "A paramilitary drone strike on Sudan’s capital, Khartoum, has killed a woman",
+     "s2"
+    ],
+    [
+     "Time",
+     "The Sudan Doctors Network said in a statement on Monday that the suburb of Arkaweet was hit",
+     "s2"
+    ],
+    [
+     "Outcome",
+     "the suburb of Arkaweet was hit by attacks involving one-way drones",
+     "s2"
+    ]
+   ],
+   "place": "khartoum",
+   "t0": "2026-12-14T00:00:00Z",
+   "t1": "2026-12-14T23:59:59Z",
+   "times_note": "Only the date was published, so it is shown across that whole day (UTC).",
+   "end": {
+    "type": "hit",
+    "text": "the suburb of Arkaweet was hit by attacks involving one-way drones",
+    "src": "s2"
+   }
+  }
+ ],
+ "notes": [],
+ "auto": {
+  "assembled_at": "2026-12-15T00:05:23.995Z",
+  "certainty": "reported",
+  "independent_outlets": 2,
+  "accounts_of": [
+   "saf"
+  ],
+  "label": "Assembled by a program from 2 reports (2 independent outlets); not reviewed by a person.",
+  "checked_by_person": false,
+  "checked_at": "2026-12-15T00:05:26.497Z",
+  "next_check": "2026-12-15T03:05:26.497Z",
+  "version": 1,
+  "first_at": "2026-12-15T00:05:26.497Z",
+  "history": [
+   {
+    "version": 1,
+    "at": "2026-12-15T00:05:26.497Z",
+    "note": "First version."
+   }
+  ],
+  "early": true
+ },
+ "war_name": "Sudan civil war"
+}
