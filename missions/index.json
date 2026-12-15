@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T06:05:17.607Z",
- "next_check": "2026-12-15T09:05:17.607Z",
+ "generated_at": "2026-12-15T09:04:53.040Z",
+ "next_check": "2026-12-15T12:04:53.040Z",
  "missions": [
   {
    "id": "auto-sudan-2026-12-14-khartoum-35ac9d",
@@ -30,12 +30,7 @@
   }
  ],
  "not_shown": {
-  "count": 2,
-  "reasons": [
-   {
-    "reason": "single_report, 1 independent outlet(s)",
-    "n": 2
-   }
-  ]
+  "count": 0,
+  "reasons": []
  }
 }
