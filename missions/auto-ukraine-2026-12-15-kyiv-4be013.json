@@ -1,0 +1,134 @@
+{
+ "id": "auto-ukraine-2026-12-15-kyiv-4be013",
+ "format": 2,
+ "name": "Reported strike on Kyiv, 15 Dec 2026",
+ "war": "ukraine",
+ "start": "2026-12-15T00:00:00Z",
+ "end": "2026-12-15T23:59:59Z",
+ "open_at": "2026-12-15T00:00:00Z",
+ "view": {
+  "center": [
+   30.524,
+   50.455
+  ],
+  "zoom": 7,
+  "pitch": 50,
+  "bearing": 0
+ },
+ "display_height_m": 1000,
+ "display_height_note": "Height not published: pieces are drawn 1,000 m above the ground.",
+ "said_by": "According to Ukraine, as reported by the outlets listed.",
+ "sources": [
+  {
+   "id": "s1",
+   "outlet": "The Kyiv Independent",
+   "title": "Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway",
+   "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/",
+   "date": "2026-12-15T19:32:56.000Z"
+  },
+  {
+   "id": "s2",
+   "outlet": "The Hindu",
+   "title": "Russian missile attack on Kyiv kills seven: mayor",
+   "url": "https://www.thehindu.com/news/international/russian-missile-attack-on-kyiv-kills-seven-mayor/article71820031.ece",
+   "date": "2026-12-15T22:19:50.000Z"
+  }
+ ],
+ "places": {},
+ "targets": {
+  "kyiv": {
+   "name": "Kyiv",
+   "lon": 30.524,
+   "lat": 50.455,
+   "side": null,
+   "what": "Russian ballistic missiles slammed Kyiv, damaging critical infrastructure, killing at least seven people"
+  }
+ },
+ "specs": {},
+ "pieces": [
+  {
+   "id": "p1",
+   "kind": "missile",
+   "spec": null,
+   "side": "ru",
+   "named_as": "ballistic missiles",
+   "count_text": "number not published",
+   "level": "class",
+   "level_note": "Type not given.",
+   "facts": [
+    [
+     "Target",
+     "Russian ballistic missiles slammed Kyiv, damaging critical infrastructure, killing at least seven people",
+     "s1"
+    ],
+    [
+     "Time",
+     "including four children, late on Dec. 15 as a prisoner exchange between Ukraine and Russia was underway",
+     "s1"
+    ]
+   ],
+   "place": "kyiv",
+   "t0": "2026-12-15T00:00:00Z",
+   "t1": "2026-12-15T23:59:59Z",
+   "times_note": "Only the date was published, so it is shown across that whole day (UTC).",
+   "end": {
+    "type": "no_track",
+    "text": "No further published track."
+   }
+  },
+  {
+   "id": "p2",
+   "kind": "missile",
+   "spec": null,
+   "side": "ru",
+   "named_as": "ballistic missile",
+   "count_text": "number not published",
+   "level": "class",
+   "level_note": "Type not given.",
+   "facts": [
+    [
+     "Target",
+     "killed at least seven people on Tuesday (December 15, 2026) and caused heating outages, Kyiv Mayor Vitali Klitschko said",
+     "s2"
+    ],
+    [
+     "Time",
+     "killed at least seven people on Tuesday (December 15, 2026)",
+     "s2"
+    ]
+   ],
+   "place": "kyiv",
+   "t0": "2026-12-15T00:00:00Z",
+   "t1": "2026-12-15T23:59:59Z",
+   "times_note": "Only the date was published, so it is shown across that whole day (UTC).",
+   "end": {
+    "type": "no_track",
+    "text": "No further published track."
+   }
+  }
+ ],
+ "notes": [],
+ "auto": {
+  "assembled_at": "2026-12-16T00:04:56.158Z",
+  "certainty": "reported",
+  "independent_outlets": 2,
+  "accounts_of": [
+   "ua"
+  ],
+  "label": "Assembled by a program from 2 reports (2 independent outlets); not reviewed by a person.",
+  "checked_by_person": false,
+  "checked_at": "2026-12-16T00:04:57.776Z",
+  "next_check": "2026-12-16T03:04:57.776Z",
+  "version": 1,
+  "first_at": "2026-12-16T00:04:57.776Z",
+  "history": [
+   {
+    "version": 1,
+    "at": "2026-12-16T00:04:57.776Z",
+    "note": "First version."
+   }
+  ],
+  "early": true
+ },
+ "war_name": "Russia–Ukraine war"
+}

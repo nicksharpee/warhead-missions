@@ -114,7 +114,7 @@
   "label": "Assembled by a program from 3 reports (2 independent outlets); not reviewed by a person.",
   "checked_by_person": false,
   "checked_at": "2026-12-14T21:05:20.169Z",
-  "next_check": "2026-12-16T00:04:34.218Z",
+  "next_check": "2026-12-16T03:04:57.776Z",
   "version": 1,
   "first_at": "2026-12-14T21:05:20.169Z",
   "history": [
@@ -124,7 +124,7 @@
     "note": "First version."
    }
   ],
-  "early": true
+  "early": false
  },
  "war_name": "Yemen war (Houthis vs Saudi-led coalition)"
 }
